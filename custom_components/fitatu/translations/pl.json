@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": { "email": "E-mail", "password": "Hasło" }
+      },
+      "reauth_confirm": {
+        "description": "Zaloguj się ponownie jako {email}.",
+        "data": { "password": "Hasło" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Błędny e-mail lub hasło.",
+      "cannot_connect": "Nie udało się połączyć z Fitatu."
+    },
+    "abort": {
+      "already_configured": "To konto jest już skonfigurowane.",
+      "reauth_successful": "Zalogowano ponownie.",
+      "unique_id_mismatch": "To inne konto Fitatu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "only_eaten": "Licz tylko pozycje oznaczone jako zjedzone",
+          "add_activity": "Doliczaj kalorie spalone na treningach do dziennego limitu"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "calories_consumed": { "name": "Spożyte kalorie" },
+      "calories_remaining": { "name": "Pozostałe kalorie" },
+      "last_meal": { "name": "Ostatni posiłek" }
+    }
+  }
+}

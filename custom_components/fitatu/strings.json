@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": { "email": "Email", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "description": "Sign in again as {email}.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong email or password.",
+      "cannot_connect": "Could not connect to Fitatu."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Signed in again.",
+      "unique_id_mismatch": "This is a different Fitatu account."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "only_eaten": "Count only items marked as eaten",
+          "add_activity": "Add calories burned in workouts to the daily limit"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "calories_consumed": { "name": "Calories consumed" },
+      "calories_remaining": { "name": "Calories remaining" },
+      "last_meal": { "name": "Last meal" }
+    }
+  }
+}

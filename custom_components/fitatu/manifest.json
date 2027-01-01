@@ -1,0 +1,12 @@
+{
+  "domain": "fitatu",
+  "name": "Fitatu",
+  "codeowners": ["@krzysztofkarolak"],
+  "config_flow": true,
+  "documentation": "https://github.com/krzysztofkarolak/home-assistant-fitatu",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/krzysztofkarolak/home-assistant-fitatu/issues",
+  "requirements": ["fitatu-api==0.6.2"],
+  "version": "0.2.0"
+}
