@@ -1,2 +1,4 @@
 pytest-homeassistant-custom-component
 fitatu-api==0.6.2
+# pytest-homeassistant-custom-component still patches habluetooth.util.recover_adapter, removed in habluetooth 10
+habluetooth<10
